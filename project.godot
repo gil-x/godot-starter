@@ -12,7 +12,7 @@ config_version=5
 
 config/name="Starter"
 run/main_scene="uid://diq4y2hosd833"
-config/features=PackedStringArray("4.4", "Forward Plus")
+config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
 
 [audio]
@@ -26,6 +26,11 @@ Vars="*res://src/global/vars.gd"
 AudioPlayer="*res://src/global/audio_player.tscn"
 Game="*res://src/global/game.gd"
 Pause="*res://src/global/pause.tscn"
+WindowManager="*res://src/global/window_manager.gd"
+
+[display]
+
+window/stretch/mode="canvas_items"
 
 [file_customization]
 

@@ -39,6 +39,7 @@ func save_data(key: String, values: Array) -> void:
 
 
 func load_data(key: String) -> Variant:
+	Debug.log("Loading Window Config...")
 	if not FileAccess.file_exists(save_path):
 		Debug.log("No savefile named found at " + save_path)
 		return null
