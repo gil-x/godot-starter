@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Godot-4.4-blue?logo=godot-engine&logoColor=white" alt="Godot 4.4" />
+  <img src="https://img.shields.io/badge/Godot-4.4-blue?logo=godot-engine&logoColor=white" alt="Godot 4.5" />
   <img src="https://img.shields.io/badge/Status-Ready-green?style=flat-square" alt="Status: Ready" />
   <img src="https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square" alt="License: MIT" />
   <img src="https://img.shields.io/badge/Made%20with-%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%20+%20%E2%9A%94%EF%B8%8F%20+%20%F0%9F%8E%AE-blue" alt="Made with dev love" />
@@ -25,7 +25,7 @@
 
 #### 🌍 1.1 Global Scripts
 
-Scenes or scripts can be made **global** and accessed from any node.  
+Scenes or scripts can be made **global** and accessed from any node.
 ➡️ To create one, go to **Projects Settings > Globals**.
 
 #### 🧪 1.2 Example Usage
@@ -131,7 +131,7 @@ func _pause() -> void:
 
 ### 💾 7. Save System
 
-Basic save and load functions are located in global **game.gd**.  
+Basic save and load functions are located in global **game.gd**.
 Saves data in _json_ format:
 
 ```json
